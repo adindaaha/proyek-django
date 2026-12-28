@@ -7,3 +7,4 @@ class PostAdmin(admin.ModelAdmin):
     list_display = ('title', 'author', 'created_date', 'published_date')
     search_fields = ('title', 'text') 
 # update lk 4.2 arifawa.
+# update lk 4.2 adindaaha
